@@ -1,0 +1,177 @@
+{
+  "Apple___Apple_scab": {
+    "disease_name": "Apple Scab",
+    "cause": "Fungus Venturia inaequalis",
+    "symptoms": "Olive-green to black velvety spots on leaves and fruit.",
+    "treatment": "Apply myclobutanil or captan fungicide during early spring. Rake and destroy fallen leaves.",
+    "prevention": "Plant scab-resistant varieties. Prune for airflow. Avoid overhead irrigation."
+  },
+  "Apple___Black_rot": {
+    "disease_name": "Apple Black Rot",
+    "cause": "Fungus Botryosphaeria obtusa",
+    "symptoms": "Brown circular lesions on leaves; fruit rot with concentric rings.",
+    "treatment": "Remove mummified fruit and cankers. Apply captan or thiophanate-methyl.",
+    "prevention": "Sanitation, proper pruning, and fungicide program during wet periods."
+  },
+  "Apple___Cedar_apple_rust": {
+    "disease_name": "Cedar Apple Rust",
+    "cause": "Fungus Gymnosporangium juniperi-virginianae",
+    "symptoms": "Yellow-orange spots on upper leaf surface; tubular structures underneath.",
+    "treatment": "Apply myclobutanil or propiconazole at bud break and two weeks later.",
+    "prevention": "Remove nearby cedar/juniper hosts where possible."
+  },
+  "Apple___healthy": {
+    "disease_name": "Healthy Apple Leaf",
+    "cause": "N/A",
+    "symptoms": "No disease symptoms.",
+    "treatment": "No treatment needed.",
+    "prevention": "Maintain regular watering, fertilization, and monitoring."
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "disease_name": "Gray Leaf Spot (Corn)",
+    "cause": "Fungus Cercospora zeae-maydis",
+    "symptoms": "Rectangular gray-to-tan lesions between leaf veins.",
+    "treatment": "Apply foliar fungicide (azoxystrobin, propiconazole) at first symptoms.",
+    "prevention": "Crop rotation, residue management, resistant hybrids."
+  },
+  "Corn_(maize)___Common_rust_": {
+    "disease_name": "Common Rust (Corn)",
+    "cause": "Fungus Puccinia sorghi",
+    "symptoms": "Small reddish-brown pustules on both leaf surfaces.",
+    "treatment": "Apply fungicide if infection is severe before tasseling.",
+    "prevention": "Plant resistant hybrids. Early planting helps avoid peak rust season."
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "disease_name": "Northern Leaf Blight (Corn)",
+    "cause": "Fungus Exserohilum turcicum",
+    "symptoms": "Long cigar-shaped gray-green lesions.",
+    "treatment": "Fungicide application at early infection. Use resistant hybrids.",
+    "prevention": "Crop rotation and residue burial."
+  },
+  "Corn_(maize)___healthy": {
+    "disease_name": "Healthy Corn Leaf",
+    "cause": "N/A",
+    "symptoms": "No disease symptoms.",
+    "treatment": "No treatment needed.",
+    "prevention": "Balanced fertilization and regular scouting."
+  },
+  "Grape___Black_rot": {
+    "disease_name": "Grape Black Rot",
+    "cause": "Fungus Guignardia bidwellii",
+    "symptoms": "Brown circular leaf spots with black pycnidia; shriveled black fruit.",
+    "treatment": "Apply myclobutanil or mancozeb from bud break through fruit set.",
+    "prevention": "Remove mummified berries and infected canes. Improve canopy airflow."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "disease_name": "Grape Esca (Black Measles)",
+    "cause": "Complex of wood-decay fungi",
+    "symptoms": "Interveinal chlorosis and necrosis; black spotting on berries.",
+    "treatment": "No curative fungicide. Remove severely infected vines. Apply wound protectants after pruning.",
+    "prevention": "Proper pruning, avoid large pruning wounds, maintain vine vigor."
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "disease_name": "Grape Leaf Blight",
+    "cause": "Fungus Pseudocercospora vitis",
+    "symptoms": "Dark brown irregular lesions on leaves.",
+    "treatment": "Apply copper-based fungicide or mancozeb.",
+    "prevention": "Canopy management and removal of infected debris."
+  },
+  "Grape___healthy": {
+    "disease_name": "Healthy Grape Leaf",
+    "cause": "N/A",
+    "symptoms": "No disease symptoms.",
+    "treatment": "No treatment needed.",
+    "prevention": "Regular pruning and balanced irrigation."
+  },
+  "Potato___Early_blight": {
+    "disease_name": "Potato Early Blight",
+    "cause": "Fungus Alternaria solani",
+    "symptoms": "Dark brown concentric rings (target spots) on older leaves.",
+    "treatment": "Apply chlorothalonil or mancozeb at first sign. Ensure adequate nitrogen.",
+    "prevention": "Crop rotation, resistant varieties, avoid overhead watering."
+  },
+  "Potato___Late_blight": {
+    "disease_name": "Potato Late Blight",
+    "cause": "Oomycete Phytophthora infestans",
+    "symptoms": "Water-soaked dark lesions with white fuzzy growth on undersides.",
+    "treatment": "Apply metalaxyl or cymoxanil-based fungicide immediately. Destroy infected plants.",
+    "prevention": "Use certified seed, resistant varieties, and avoid prolonged leaf wetness."
+  },
+  "Potato___healthy": {
+    "disease_name": "Healthy Potato Leaf",
+    "cause": "N/A",
+    "symptoms": "No disease symptoms.",
+    "treatment": "No treatment needed.",
+    "prevention": "Maintain proper hilling and irrigation scheduling."
+  },
+  "Tomato___Bacterial_spot": {
+    "disease_name": "Tomato Bacterial Spot",
+    "cause": "Bacteria Xanthomonas spp.",
+    "symptoms": "Small water-soaked spots that turn brown with yellow halos.",
+    "treatment": "Apply copper-based bactericide. Avoid working with wet plants.",
+    "prevention": "Use pathogen-free seed, crop rotation, and drip irrigation."
+  },
+  "Tomato___Early_blight": {
+    "disease_name": "Tomato Early Blight",
+    "cause": "Fungus Alternaria solani",
+    "symptoms": "Brown target-like spots on lower leaves; yellowing around lesions.",
+    "treatment": "Apply chlorothalonil or copper fungicide. Remove infected lower leaves.",
+    "prevention": "Mulch to prevent soil splash, rotate crops, stake plants for airflow."
+  },
+  "Tomato___Late_blight": {
+    "disease_name": "Tomato Late Blight",
+    "cause": "Oomycete Phytophthora infestans",
+    "symptoms": "Dark water-soaked spots; white fungal growth on leaf undersides.",
+    "treatment": "Apply copper-based fungicide. Remove and destroy infected plants immediately.",
+    "prevention": "Use resistant varieties, avoid overhead watering, improve air circulation."
+  },
+  "Tomato___Leaf_Mold": {
+    "disease_name": "Tomato Leaf Mold",
+    "cause": "Fungus Passalora fulva",
+    "symptoms": "Pale green-yellow spots on upper surface; olive-green mold underneath.",
+    "treatment": "Improve ventilation. Apply chlorothalonil or copper fungicide.",
+    "prevention": "Reduce humidity, increase spacing, avoid leaf wetting."
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "disease_name": "Tomato Septoria Leaf Spot",
+    "cause": "Fungus Septoria lycopersici",
+    "symptoms": "Small circular spots with gray centers and dark margins.",
+    "treatment": "Apply chlorothalonil or mancozeb. Remove infected leaves.",
+    "prevention": "Mulch, rotate crops, avoid overhead irrigation."
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "disease_name": "Two-Spotted Spider Mite",
+    "cause": "Mite Tetranychus urticae",
+    "symptoms": "Stippling, yellowing, and fine webbing on leaf undersides.",
+    "treatment": "Apply insecticidal soap or neem oil. Increase humidity.",
+    "prevention": "Regular monitoring, avoid water stress, encourage natural predators."
+  },
+  "Tomato___Target_Spot": {
+    "disease_name": "Tomato Target Spot",
+    "cause": "Fungus Corynespora cassiicola",
+    "symptoms": "Brown lesions with concentric rings on leaves and fruit.",
+    "treatment": "Apply azoxystrobin or chlorothalonil fungicide.",
+    "prevention": "Crop rotation and removal of infected debris."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "disease_name": "Tomato Yellow Leaf Curl Virus",
+    "cause": "Virus (TYLCV), transmitted by whiteflies",
+    "symptoms": "Upward curling and yellowing of leaves; stunted growth.",
+    "treatment": "No cure. Control whiteflies with insecticidal soap or imidacloprid. Remove infected plants.",
+    "prevention": "Use virus-resistant varieties and reflective mulches."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "disease_name": "Tomato Mosaic Virus",
+    "cause": "Virus (ToMV)",
+    "symptoms": "Mottled light and dark green patterns; distorted leaves.",
+    "treatment": "No cure. Remove infected plants. Disinfect tools.",
+    "prevention": "Use resistant varieties, avoid tobacco contact, practice sanitation."
+  },
+  "Tomato___healthy": {
+    "disease_name": "Healthy Tomato Leaf",
+    "cause": "N/A",
+    "symptoms": "No disease symptoms.",
+    "treatment": "No treatment needed.",
+    "prevention": "Consistent watering, balanced fertilizer, and regular scouting."
+  }
+}
